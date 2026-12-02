@@ -8,6 +8,8 @@
 	<string>priority</string>
 	<key>Workspace.activityGroupingResetToPriority</key>
 	<true/>
+	<key>Workspace.animationStyle</key>
+	<string>off</string>
 	<key>Workspace.appIcon</key>
 	<string>dark</string>
 	<key>Workspace.appearance</key>
@@ -28,6 +30,8 @@
 	<string>both</string>
 	<key>Workspace.interfaceStyle</key>
 	<string>useTheme</string>
+	<key>Workspace.launchKeyboardLayoutID</key>
+	<string>com.apple.keylayout.US</string>
 	<key>Workspace.lightThemeID</key>
 	<string>custom-37782C63-B986-49C6-A252-3BAB24C1F286</string>
 	<key>Workspace.paneDensity</key>
@@ -64,6 +68,10 @@
 	<false/>
 	<key>Workspace.terminalAllowsLigatures</key>
 	<false/>
+	<key>Workspace.terminalBoldFaceStyle</key>
+	<string>Medium</string>
+	<key>Workspace.terminalBoldItalicFaceStyle</key>
+	<string>Medium Italic</string>
 	<key>Workspace.terminalCellHeightPercent</key>
 	<real>30.0</real>
 	<key>Workspace.terminalCharacterSpacing</key>
@@ -90,6 +98,8 @@
 	<string>Light</string>
 	<key>Workspace.terminalImproveTextContrast</key>
 	<false/>
+	<key>Workspace.terminalItalicFaceStyle</key>
+	<string>Light Italic</string>
 	<key>Workspace.terminalPaddingColor</key>
 	<string>background</string>
 	<key>Workspace.terminalSelectionForeground</key>
@@ -99,11 +109,15 @@
 	<key>Workspace.terminalSmoothScrolling</key>
 	<true/>
 	<key>Workspace.terminalSynthesizesMissingStyles</key>
-	<true/>
+	<false/>
 	<key>Workspace.terminalUseThemePalette</key>
 	<false/>
+	<key>Workspace.terminalUsesBoldFace</key>
+	<true/>
 	<key>Workspace.terminalUsesDisplayP3</key>
 	<false/>
+	<key>Workspace.terminalUsesItalicFace</key>
+	<true/>
 	<key>Workspace.tintsPanesWithProgramBackground</key>
 	<true/>
 	<key>Workspace.usesGestures</key>

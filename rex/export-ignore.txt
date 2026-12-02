@@ -20,3 +20,5 @@ rex.sync.hosts-migrated.*
 Workspace.openWindows
 InsertPath.recentPaths.v2
 Workspace.sidebarCollapsed
+Shortcuts.newSessionSwapPrompt
+Shortcuts.tabMoveArrowsPrompt

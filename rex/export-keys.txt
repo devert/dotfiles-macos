@@ -62,3 +62,10 @@ Workspace.sidebarTextPointSize
 Workspace.activityGrouping
 Workspace.activityGroupingResetToPriority
 Workspace.terminalSynthesizesMissingStyles
+Workspace.animationStyle
+Workspace.launchKeyboardLayoutID
+Workspace.terminalBoldFaceStyle
+Workspace.terminalBoldItalicFaceStyle
+Workspace.terminalItalicFaceStyle
+Workspace.terminalUsesBoldFace
+Workspace.terminalUsesItalicFace
