@@ -109,12 +109,6 @@ sudo ln -s ~/.dotfiles/macos/DefaultKeyBinding.dict ~/Library/KeyBindings/Defaul
 # Save screenshots to a folder on the desktop
 defaults write com.apple.screencapture location -string "${HOME}/Desktop/Screenshots"
 
-# Enable subpixel font rendering on non-Apple LCDs and fix blurry thin type.
-# http://osxdaily.com/2018/09/26/fix-blurry-thin-fonts-text-macos-mojave/
-# TODO: Still a problem in macOS Tahoe?
-# defaults write -g CGFontRenderingFontSmoothingDisabled -bool NO
-# defaults -currentHost write -g AppleFontSmoothing -int 1
-
 
 ###############################################################################
 # Sound
@@ -157,9 +151,6 @@ defaults write com.apple.finder FXPreferredViewStyle -string "Nlsv"
 # Disable actions when double-clicking a window’s title
 defaults write NSGlobalDomain AppleActionOnDoubleClick -string "None"
 
-# Disable the click wallpaper to show the desktop feature
-defaults write com.apple.WindowManager EnableStandardClickToShowDesktop -bool false
-
 # Enable snap-to-grid for icons on the desktop and in other icon views
 /usr/libexec/PlistBuddy -c "Set :DesktopViewSettings:IconViewSettings:arrangeBy grid" ~/Library/Preferences/com.apple.finder.plist
 /usr/libexec/PlistBuddy -c "Set :FK_StandardViewSettings:IconViewSettings:arrangeBy grid" ~/Library/Preferences/com.apple.finder.plist
@@ -177,7 +168,7 @@ defaults write com.apple.WindowManager EnableStandardClickToShowDesktop -bool fa
 
 
 ###############################################################################
-# Dock
+# Desktop & Dock
 ###############################################################################
 
 # Wipe all (default) app icons from the Dock
@@ -218,6 +209,34 @@ defaults write com.apple.dock wvous-tr-corner -int 0 # Top right
 defaults write com.apple.dock wvous-bl-corner -int 0 # Bottom left
 defaults write com.apple.dock wvous-br-corner -int 0 # Bottom right
 
+# Desktop & Stage Manager
+# -----------------------------------------------------------------------------
+
+# Click wallpaper to show desktop
+defaults write com.apple.WindowManager EnableStandardClickToShowDesktop -int 0
+
+# Windows
+# -----------------------------------------------------------------------------
+
+# Drag windows to left or right edge of screen to tile
+defaults write com.apple.WindowManager EnableTilingByEdgeDrag -int 0
+
+# Drag windows to menu bar to fill screen
+defaults write com.apple.WindowManager EnableTopTilingByEdgeDrag -int 0
+
+# Hold ⌥ key while dragging windows to tile
+defaults write com.apple.WindowManager EnableTilingOptionAccelerator -int 0
+
+# Tiled windows have margins
+defaults write com.apple.WindowManager EnableTiledWindowMargins -int 0
+
+###############################################################################
+# Accessibility
+###############################################################################
+
+# Motion
+# -----------------------------------------------------------------------------
+defaults write com.apple.universalaccess reduceMotion -int 0
 
 ###############################################################################
 # Kill affected applications
