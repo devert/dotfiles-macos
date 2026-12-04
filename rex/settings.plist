@@ -4,6 +4,8 @@
 <dict>
 	<key>RexAppUpdateAutomation</key>
 	<string>notify</string>
+	<key>Workspace.activePaneBorderColor</key>
+	<string>accent</string>
 	<key>Workspace.activityGrouping</key>
 	<string>priority</string>
 	<key>Workspace.activityGroupingResetToPriority</key>
@@ -22,12 +24,18 @@
 	<false/>
 	<key>Workspace.darkThemeID</key>
 	<string>custom-AD40A323-3325-4676-89DF-7507082824B4</string>
+	<key>Workspace.experiments.isAdvancedAppearanceEnabled</key>
+	<true/>
 	<key>Workspace.experiments.terminalGridAnchor</key>
 	<string>top</string>
 	<key>Workspace.experiments.usesNewQuickSwitcher</key>
 	<true/>
+	<key>Workspace.inactivePaneContentOpacity</key>
+	<real>0.5</real>
 	<key>Workspace.inactivePaneFadeMode</key>
 	<string>both</string>
+	<key>Workspace.inactivePaneSurfaceOpacity</key>
+	<real>0.8</real>
 	<key>Workspace.interfaceStyle</key>
 	<string>useTheme</string>
 	<key>Workspace.launchKeyboardLayoutID</key>
@@ -46,12 +54,14 @@
 	<false/>
 	<key>Workspace.showsPaneHeaders</key>
 	<true/>
+	<key>Workspace.showsSpecularHighlights</key>
+	<true/>
 	<key>Workspace.sidebarPosition</key>
 	<string>left</string>
 	<key>Workspace.sidebarShowsActivity</key>
 	<false/>
 	<key>Workspace.sidebarTextPointSize</key>
-	<real>13.0</real>
+	<real>14.0</real>
 	<key>Workspace.sidebarWidth</key>
 	<real>230.0</real>
 	<key>Workspace.smoothResizeEnabled</key>
@@ -120,12 +130,18 @@
 	<true/>
 	<key>Workspace.tintsPanesWithProgramBackground</key>
 	<true/>
+	<key>Workspace.usesAdvancedCustomization</key>
+	<false/>
 	<key>Workspace.usesGestures</key>
 	<false/>
+	<key>Workspace.usesInactiveWindowStyles</key>
+	<true/>
 	<key>Workspace.usesPaneGlass</key>
 	<false/>
 	<key>Workspace.usesStandardInactiveWindowPaneStyles</key>
 	<true/>
+	<key>Workspace.windowTransparencyPercent</key>
+	<integer>0</integer>
 	<key>rex.agents.names-sessions</key>
 	<true/>
 	<key>rex.client.remoteControl</key>

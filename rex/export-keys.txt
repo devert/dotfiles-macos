@@ -69,3 +69,11 @@ Workspace.terminalBoldItalicFaceStyle
 Workspace.terminalItalicFaceStyle
 Workspace.terminalUsesBoldFace
 Workspace.terminalUsesItalicFace
+Workspace.activePaneBorderColor
+Workspace.experiments.isAdvancedAppearanceEnabled
+Workspace.inactivePaneContentOpacity
+Workspace.inactivePaneSurfaceOpacity
+Workspace.showsSpecularHighlights
+Workspace.usesAdvancedCustomization
+Workspace.usesInactiveWindowStyles
+Workspace.windowTransparencyPercent
