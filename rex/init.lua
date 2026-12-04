@@ -35,6 +35,10 @@ rex.action({
 rex.bind("ctrl+shift+j", "send_key_x3", { key = "ctrl+j" })
 rex.bind("ctrl+shift+k", "send_key_x3", { key = "ctrl+k" })
 
+-- Cmd+Shift+J/K scrolls the focused pane's scrollback down/up 3 lines
+rex.bind("cmd+shift+j", "client.scroll.lines", { count = 3 })
+rex.bind("cmd+shift+k", "client.scroll.lines", { count = -3 })
+
 -- Cmd+\ toggles the sidebar
 rex.bind("cmd+\\", "client.sidebar.toggle")
 
