@@ -38,6 +38,9 @@ rex.bind("ctrl+shift+k", "send_key_x3", { key = "ctrl+k" })
 -- Cmd+\ toggles the sidebar
 rex.bind("cmd+\\", "client.sidebar.toggle")
 
+-- Cmd+Shift+Y enters copy mode (Default: Cmd+Shift+C is Raycast clipboard history)
+rex.bind("cmd+shift+y", "pane.copy_mode.enter")
+
 -- Cmd+Shift+R reloads the Rex config
 rex.bind("cmd+shift+r", "client.config.reload")
 
