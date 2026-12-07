@@ -46,6 +46,8 @@
 	<string>comfortable</string>
 	<key>Workspace.playsProgramActivitySounds</key>
 	<false/>
+	<key>Workspace.prefersGeneratedTitles</key>
+	<true/>
 	<key>Workspace.preservesWindowWidthOnSidebarToggle</key>
 	<true/>
 	<key>Workspace.shellIconTheme</key>
@@ -143,7 +145,7 @@
 	<key>Workspace.windowTransparencyPercent</key>
 	<integer>0</integer>
 	<key>rex.agents.names-sessions</key>
-	<true/>
+	<false/>
 	<key>rex.client.remoteControl</key>
 	<true/>
 	<key>rex.developer-mode-enabled</key>

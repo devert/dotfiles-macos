@@ -77,3 +77,4 @@ Workspace.showsSpecularHighlights
 Workspace.usesAdvancedCustomization
 Workspace.usesInactiveWindowStyles
 Workspace.windowTransparencyPercent
+Workspace.prefersGeneratedTitles
