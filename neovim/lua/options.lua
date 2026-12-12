@@ -27,11 +27,10 @@ vim.opt.sessionoptions = { "buffers", "curdir", "folds", "globals", "help", "tab
 -- padding under it.
 vim.opt.cmdheight = 0
 require("vim._core.ui2").enable({
-  msg = {
-    targets = "msg",
-    msg = { timeout = 4000 },
-  },
+  msg = { targets = "msg" },
 })
+-- Nvim 0.13 moved the ui2 message timeout into 'messagesopt'.
+vim.opt.messagesopt:append("timeout:4000")
 -- Hide the messages of the built-in Ctrl+N/Ctrl+P completion, such as "match 1 of 12"
 -- and "Pattern not found". The LSP completion menu is blink.cmp (lua/plugins/blink-cmp.lua).
 vim.opt.shortmess:append("c")
