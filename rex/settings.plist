@@ -67,7 +67,7 @@
 	<key>Workspace.sidebarTextPointSize</key>
 	<real>14.0</real>
 	<key>Workspace.sidebarWidth</key>
-	<real>230.0</real>
+	<real>280.0</real>
 	<key>Workspace.smoothResizeEnabled</key>
 	<true/>
 	<key>Workspace.tabIconColorMode</key>
@@ -156,13 +156,13 @@
 	<true/>
 	<key>rex.server.block-plugin-reload-enabled</key>
 	<false/>
+	<key>rex.server.hosted-web-client-origin-removed</key>
+	<true/>
 	<key>rex.server.run-mode</key>
 	<string>bundled</string>
 	<key>rex.server.tailnet-enabled</key>
 	<true/>
 	<key>rex.server.web-client-origin-patterns</key>
-	<array>
-		<string>https://rex.superlogical.com</string>
-	</array>
+	<array/>
 </dict>
 </plist>

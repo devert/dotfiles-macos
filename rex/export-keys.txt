@@ -79,3 +79,4 @@ Workspace.usesInactiveWindowStyles
 Workspace.windowTransparencyPercent
 Workspace.prefersGeneratedTitles
 AppleShowScrollBars
+rex.server.hosted-web-client-origin-removed
